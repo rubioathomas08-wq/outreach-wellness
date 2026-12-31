@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import FloatingBookButton from "@/components/FloatingBookButton";
 import MovingBanner from "@/components/MovingBanner";
 import MovingAnnouncement from "@/components/MovingAnnouncement";
+import PromoPopup from "@/components/PromoPopup";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -91,6 +92,7 @@ export default function RootLayout({
         <Footer />
         <FloatingBookButton />
         <MovingAnnouncement />
+        <PromoPopup />
       </body>
     </html>
   );
