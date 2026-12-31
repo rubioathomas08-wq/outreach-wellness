@@ -7,6 +7,7 @@ import Button from "@/components/Button";
 import ServiceMarquee from "@/components/ServiceMarquee";
 import PromoSection from "@/components/PromoSection";
 import StatsCounter from "@/components/StatsCounter";
+import { GIFT_CARD_URL } from "@/lib/links";
 
 const BOOKING_URL =
   "https://www.tebra.com/care/provider/casey-meeks-np-c-1013300045";
@@ -364,6 +365,29 @@ export default function Home() {
               )}
             </motion.div>
           ))}
+        </div>
+      </SectionWrapper>
+
+      {/* Gift cards */}
+      <SectionWrapper id="gift-cards">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-6 border-y border-gold/30 py-10 text-center md:text-left">
+          <div>
+            <h2 className="font-display text-2xl md:text-3xl text-off-white mb-2">
+              Give the Gift of{" "}
+              <span className="italic text-gold-metallic">Wellness</span>
+            </h2>
+            <p className="text-gray-text leading-relaxed">
+              Send an Outreach Wellness eGift card to someone you care about.
+            </p>
+          </div>
+          <Button
+            href={GIFT_CARD_URL}
+            target="_blank"
+            variant="secondary"
+            className="whitespace-nowrap"
+          >
+            Buy a Gift Card
+          </Button>
         </div>
       </SectionWrapper>
 
