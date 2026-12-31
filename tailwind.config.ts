@@ -20,8 +20,8 @@ const config: Config = {
         "warm-cream": "#F5F0EB",
       },
       fontFamily: {
-        display: ["Playfair Display", "serif"],
-        body: ["DM Sans", "sans-serif"],
+        display: ["var(--font-display)", "serif"],
+        body: ["var(--font-body)", "sans-serif"],
       },
     },
   },

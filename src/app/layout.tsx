@@ -11,6 +11,7 @@ import PromoPopup from "@/components/PromoPopup";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
+  style: ["normal", "italic"],
   variable: "--font-display",
   display: "swap",
 });
