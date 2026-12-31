@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { GIFT_CARD_URL } from "@/lib/links";
 import { useMoveState } from "@/lib/useMoveState";
 import { MOVE_DATE_SHORT, NEW_LOCATION, mapsSearchUrl } from "@/lib/location";
 
@@ -45,6 +46,7 @@ export default function Footer() {
                   label: "Book Appointment",
                   external: true,
                 },
+                { href: GIFT_CARD_URL, label: "Gift Cards", external: true },
               ].map((link) =>
                 link.external ? (
                   <a
