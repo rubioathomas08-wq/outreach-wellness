@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import SectionWrapper from "@/components/SectionWrapper";
 import Button from "@/components/Button";
 import ServiceMarquee from "@/components/ServiceMarquee";
+import PromoSection from "@/components/PromoSection";
 import StatsCounter from "@/components/StatsCounter";
 
 const BOOKING_URL =
@@ -266,6 +267,9 @@ export default function Home() {
 
       {/* Service Marquee — gentle scrolling band of italic service names */}
       <ServiceMarquee />
+
+      {/* Current promo flyer; removes itself at PROMO.endsAt */}
+      <PromoSection />
 
       {/* Services Overview */}
       <SectionWrapper>
